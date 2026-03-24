@@ -1,0 +1,10 @@
+# Ignore sample generation dataset
+*.csv
+
+# Ignore python caches
+__pycache__/
+*.pyc
+
+# Ignore environment/IDE folders
+.vscode/
+.env
